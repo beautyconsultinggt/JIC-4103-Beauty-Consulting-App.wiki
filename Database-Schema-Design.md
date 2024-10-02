@@ -6,7 +6,4 @@ One-to-Few - Prefer embedding
 One-to-Many - Prefer embedding
 One-to-Squillions - Prefer Referencing
 Many-to-Many - Prefer Referencing
-https://www.mongodb.com/developer/products/mongodb/schema-design-anti-pattern-massive-arrays/
-
-https://www.mongodb.com/blog/post/6-rules-of-thumb-for-mongodb-schema-design
 3. Why should we prefer _id? DB will always have an index for _id.
