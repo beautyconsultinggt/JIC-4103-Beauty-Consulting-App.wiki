@@ -1,7 +1,7 @@
 There are 2 collections: Accounts, Photos. Each document in any collection, by defaults in Mongoose, has an _id field that acts as a primary key. 
 
 ## Accounts
-This collection stores account data for authentication and profiles. There are two kinds of documents that can be stored in Accounts: clients and stylists. Since their schemas share some, but not all fields, we use Mongoose.discriminator to implement polymorphism. 
+This collection stores account data for authentication and profiles. All the data for a single user is stored in a single document. There are two kinds of documents that can be stored in Accounts: clients and stylists. Since their schemas share some, but not all fields, we use Mongoose.discriminator to implement polymorphism. 
 
 Specifically, shared fields for authentication are defined in models/account.js
 The fields that differ are defined in models/client.js and models/stylist.js
