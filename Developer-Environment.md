@@ -1,6 +1,11 @@
 ## Dependencies
 1. Install Node.js and NPM
 
+## Editor
+We recommend using VSCode. But regardless of your editor, you should use Prettier (formatter) to ensure consistent code convention. The reasons for choosing these tools is because they are commonly used and easy to set up.
+
+# Environment Variables
+
 ## Backend
 We are using Node.js with Express on the backend. We use the dotenv package to manage environment variables, which can be accessed in code with process.env.<variable name>.
 
