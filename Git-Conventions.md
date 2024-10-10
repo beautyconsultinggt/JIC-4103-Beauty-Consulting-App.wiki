@@ -1,0 +1,2 @@
+## Branch Naming
+Use hyphens
