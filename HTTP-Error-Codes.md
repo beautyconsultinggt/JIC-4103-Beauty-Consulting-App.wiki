@@ -1,4 +1,4 @@
-##[Mozilla Reference]( https://developer.mozilla.org/en-US/docs/Web/HTTP/Status )
+## [Mozilla Reference]( https://developer.mozilla.org/en-US/docs/Web/HTTP/Status )
 
 ### [Informational responses](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status#information_responses) (`100` – `199`)
 
