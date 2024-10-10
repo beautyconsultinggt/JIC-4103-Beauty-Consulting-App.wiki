@@ -33,6 +33,6 @@ ifconfig | grep "inet " | grep -Fv 127.0.0.1 | awk '{print $2}'
 
 Environment variables will be different for local development and production deployment of the application.  
 
-TODO: clarify production environment, `.env.development`, and `.env.production`
+> TODO: clarify production environment, `.env.development`, and `.env.production`
 
 More details found here https://github.com/bkeepers/dotenv/blob/c6e583a/README.md#what-other-env-files-can-i-use
