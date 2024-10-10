@@ -1,22 +1,21 @@
-Reference: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status )
+[Mozilla Reference]( https://developer.mozilla.org/en-US/docs/Web/HTTP/Status )
 
-Summary
 
-[Informational responses](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status#information_responses) (100 – 199)
+## [Informational responses](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status#information_responses) (`100` – `199`)
 
-[Successful responses](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status#successful_responses) (200 – 299
+## [Successful responses](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status#successful_responses) (`200` – `299`)
 
-On a successful GET request: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/200 
+On a successful GET request: [200](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/200)
 
-On a successful POST/PUT request: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/201 )
+On a successful POST/PUT request: [201](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/201)
 
-[Redirection messages](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status#redirection_messages) (300 – 399)
+## [Redirection messages](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status#redirection_messages) (`300` – `399`)
 
-[Client error responses](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status#client_error_responses) (400 – 499
+## [Client error responses](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status#client_error_responses) (`400` – `499`)
 
-Malformed Request: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400 
+Malformed Request: [400](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400)
 
-Client is not authenticated or provided invalid credentials: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/401 
+Client is not authenticated or provided invalid credentials: [401](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/401)
 
 Client is authenticated, but is unauthorized to access a resource: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403 
 
