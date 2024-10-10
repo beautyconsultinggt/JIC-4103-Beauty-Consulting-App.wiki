@@ -1,12 +1,12 @@
 Welcome to the JIC-4103-Beauty-Consulting-App wiki!
 
 For developer environment and guidelines, see
-[[Developer Environment]]
-[[Git Conventions]]
-[[Tips for Database Schema Design]]
-[[HTTP Error Codes]]
+- [[Developer Environment]]
+- [[Git Conventions]]
+- [[Tips for Database Schema Design]]
+- [[HTTP Error Codes]]
 
-For docs on the codebase/architecture, see
+- For docs on the codebase/architecture, see
 [[Database Schema]]
 
 ## FAQ
