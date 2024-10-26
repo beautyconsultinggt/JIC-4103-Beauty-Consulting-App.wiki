@@ -1,6 +1,6 @@
 ![JIC4103-MongoDB drawio](https://github.com/user-attachments/assets/517e943e-4824-4b12-b71b-b03193e43edd)
->TODO: the descriptions below are outdated, they should be updated
-There are 2 collections: Accounts, Photos. Each document in any collection, by defaults in Mongoose, has an _id field that acts as a primary key. 
+
+There are 4 collections: Accounts, Appointments, Chats, Photos. Each document in any collection, by defaults in Mongoose, has an _id field that acts as a primary key. 
 
 ## Accounts
 This collection stores account data for authentication and profiles. All the data for a single user is stored in a single document. There are two kinds of documents that can be stored in Accounts: clients and stylists. Since their schemas share some, but not all fields, we use Mongoose.discriminator to implement polymorphism. 
@@ -15,6 +15,12 @@ const Client = Account.discriminator("Client", ClientSchema);
 
 ## Photos
 Each document in this collection is a user-uploaded photo. The fields in each document are
-- photoData: a binary buffer containing the photo's raw data
-- everything else is just metadata
+- data: a binary buffer containing the photo's raw data
+- contentType: image encoding format
+- uploadDate: self-explanatory
+
+## Appointments
+> TODO:
+## Chats
+>TODO:
 
