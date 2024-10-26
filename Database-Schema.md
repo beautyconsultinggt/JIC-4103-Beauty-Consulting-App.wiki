@@ -1,5 +1,5 @@
 ![JIC4103-MongoDB drawio](https://github.com/user-attachments/assets/517e943e-4824-4b12-b71b-b03193e43edd)
->TODOO: the descriptions below are outdated, they should be updated
+>TODO: the descriptions below are outdated, they should be updated
 There are 2 collections: Accounts, Photos. Each document in any collection, by defaults in Mongoose, has an _id field that acts as a primary key. 
 
 ## Accounts
