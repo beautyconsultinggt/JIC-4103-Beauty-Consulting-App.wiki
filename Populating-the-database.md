@@ -1,0 +1,1 @@
+run `node populateDB.js` inside `server`.
