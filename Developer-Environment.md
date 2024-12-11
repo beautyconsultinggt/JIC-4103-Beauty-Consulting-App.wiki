@@ -4,16 +4,6 @@
 ## Editor
 We recommend using VSCode. But regardless of your editor, you should use Prettier (formatter) to ensure consistent code convention. The reasons for choosing these tools is because they are commonly used and easy to set up.
 
-## Email Testing
-We are using mailpit to test emails during development. To get started, install and start mailpit. If you are MacOS, this is done easily via
-
-```
-brew install mailpit
-brew services start mailpit
-```
-
-The SMTP server is served on port 1025. You can view sent and recieved emails on  port 8025.
-
 # Environment Variables
 
 ## Backend
