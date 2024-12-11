@@ -1,10 +1,7 @@
-Welcome to the JIC-4103-Beauty-Consulting-App wiki!
+Welcome to the AXEL wiki!
 
 For developer guidelines and Troubleshooting, see
-- [[Developer Environment]]
 - [[Git Conventions]]
-- [[Common Bugs]]
-- [[Tips for Database Schema Design]]
 - [[HTTP Error Codes]]
 
 For docs on the codebase/architecture, see
